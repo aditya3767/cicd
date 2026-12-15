@@ -10,6 +10,6 @@ COPY . .
 
 EXPOSE 5000
 
-#RUN pytest test_app.py -v
+RUN pytest test_app.py -v
 
 CMD ["python","app.py"]
